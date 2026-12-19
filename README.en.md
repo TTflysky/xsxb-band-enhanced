@@ -1,5 +1,9 @@
 # XSXB-Band
 
+An independently maintained enhancement of [sparklecatta-lang/XSXB-Band](https://github.com/sparklecatta-lang/XSXB-Band) based on [4450128](https://github.com/sparklecatta-lang/XSXB-Band/commit/4450128bb48888c3247d77ff9ba5ebb13cef186e). Thank you to the original author for sharing the project under the [MIT License](LICENSE). Copyright (c) 2026 sparklecatta-lang.
+
+The enhanced studio adds a shared download queue, file-level diagnostics, retries, direct track controls and 36 new playable sounds with 482 on-demand [CC0 recordings](docs/SAMPLE-LICENSES.md). Contributed upstream in [PR #5](https://github.com/sparklecatta-lang/XSXB-Band/pull/5).
+
 [中文](README.md) | **English**
 
 Let your agent write the score, and let real recorded instruments play it.
@@ -16,7 +20,7 @@ XSXB-Band splits the work differently. A score is text, which is what language m
 
 Send the repository URL to your agent (Claude Code, Codex or any agent that can read docs and run commands) together with:
 
-> Please install XSXB-Band from https://github.com/sparklecatta-lang/XSXB-Band. Follow AGENTS.md to install dependencies, build, test, start the server and install the skill. Do not pre-download the whole sample library.
+> Please install XSXB-Band Enhanced from https://gitee.com/tang-changxu/xsxb-band-enhanced. Follow AGENTS.md to install dependencies, build, test, start the server and install the skill. Do not pre-download the whole sample library.
 
 The agent reads the steps from [AGENTS.md](AGENTS.md) (written in Chinese; agents handle it fine). Manual install: Node.js 22.12+ (24 LTS recommended), run `npm ci`, `npm run build`, `npm start` (or double-click `start.bat` on Windows), open http://127.0.0.1:4318, then copy `skills/xsxb-band/` into your agent's skills folder.
 

@@ -1,4 +1,12 @@
-# XSXB-Band · 小宝乐队
+# XSXB-Band Enhanced · 小宝乐队增强版
+
+本仓库是 [sparklecatta-lang/XSXB-Band](https://github.com/sparklecatta-lang/XSXB-Band) 的非官方增强版，由 [tang-changxu](https://gitee.com/tang-changxu) 维护。感谢原作者开源小宝乐队！基于 [4450128](https://github.com/sparklecatta-lang/XSXB-Band/commit/4450128bb48888c3247d77ff9ba5ebb13cef186e)，保留原项目提交历史和 [MIT 许可](LICENSE)，原作 Copyright (c) 2026 sparklecatta-lang。
+
+- 在播放栏打开 **音源管理**，可看下载队列、进度、失败原因和逐个缺失文件。点“补齐工程音源”即可为当前工程补全所需资源。[工作台操作指南](docs/GUIDE.md)
+- 新增 36 个实录音色与音效组，扩展鼓机、检索、试听和 MIDI 映射。482 份新增录音来自 VCSL 与 VSCO 2 Community Edition，均采用 CC0，使用时按需下载到本机。[采样来源与许可](docs/SAMPLE-LICENSES.md)
+- 代码和音源映射已通过 [上游 PR #5](https://github.com/sparklecatta-lang/XSXB-Band/pull/5) 提交给原作者。
+
+---
 
 **中文** | [English](README.en.md)
 
@@ -16,7 +24,7 @@ XSXB-Band 换了一个分工：谱子本质上是文字，交给 AI 写；演奏
 
 不需要自己研究 Node.js 和构建命令。把仓库地址发给你的 Agent（Claude Code、Codex 等能读文档、能跑命令的 Agent），并发送：
 
-> 请安装 XSXB-Band：https://github.com/sparklecatta-lang/XSXB-Band 。按仓库里的 AGENTS.md 安装依赖、构建、测试、启动服务，并把 skill 装好。不要预先下载整个音源库。
+> 请安装 XSXB-Band 增强版：https://gitee.com/tang-changxu/xsxb-band-enhanced 。按仓库里的 AGENTS.md 安装依赖、构建、测试、启动服务，并把 skill 装好。不要预先下载整个音源库。
 
 Agent 会从 [AGENTS.md](AGENTS.md) 读取安装步骤。手动安装：需要 Node.js 22.12+（推荐 24 LTS），运行 `npm ci`、`npm run build`、`npm start`（Windows 可双击 `start.bat`），然后打开 http://127.0.0.1:4318 ，再把 `skills/xsxb-band/` 复制进 Agent 的 skills 目录。
 
